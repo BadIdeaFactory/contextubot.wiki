@@ -48,5 +48,9 @@ The Journalist writes articles in an attempt to promote a specific world-view fo
 * to embed content (reliably)
 * to reference content (with fixed and reliable hyperlinks)
 
+## Why
 
+* to reveal "the truth"
+* to gain more eyeballs
+* to keep their corporate sponsors happy (if they have them)
 
