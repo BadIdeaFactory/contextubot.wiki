@@ -38,7 +38,7 @@ The Student is looking for a tool that will help them produce material as part o
 
 # Journalist 
 
-The Journalist writes articles in an attempt to promote a specific world-view.
+The Journalist writes articles in an attempt to promote a specific world-view for themselves or their organisation.
 
 ## Wants
 
