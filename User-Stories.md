@@ -14,26 +14,39 @@ The Social Media User is a user that encounters video clips on Social Media (Twi
 
 * to use in discussion
 * to use in creating new social media content
+* for the lulz
 * to boost own personal brand
 
 
 # Student (Media / Social)
 
-The Student wishes to use ContextuBot as resource for studies. Allowing them to easily obtain various information on video clips that they may encounter on various channels.
+The Student is looking for a tool that will help them produce material as part of their studies. 
 
 ## Wants 
 
 * to obtain context (encompassing material)
-* to obtain meta-data (dates, locations, original broadcaster/publisher, transcript)
+* to obtain meta-data (dates, locations, original creator/broadcaster/publisher, transcript)
 * to find related content
-* to embed content
-* to reference content (with fixed and reliable links)
+* to embed content (reliably)
+* to reference content (with fixed and reliable hyperlinks)
 
 ## Why
 
 * to write critiques / essays
 * to obtain a qualification in relevant studies
 
+
+# Journalist 
+
+The Journalist writes articles in an attempt to promote a specific world-view.
+
+## Wants
+
+* to obtain context (encompassing material)
+* to obtain meta-data (dates, locations, original creator/broadcaster/publisher, transcript)
+* to find related content
+* to embed content (reliably)
+* to reference content (with fixed and reliable hyperlinks)
 
 
 
