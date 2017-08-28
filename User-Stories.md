@@ -54,3 +54,42 @@ The Journalist writes articles in an attempt to promote a specific world-view fo
 * to gain more eyeballs
 * to keep their corporate sponsors happy (if they have them)
 
+# Activist
+
+The Activist has a political agenda they wish to promote.
+
+## Wants
+
+* to obtain context (encompassing material)
+* to obtain meta-data (dates, locations, original creator/broadcaster/publisher, transcript)
+* to find related content
+* to embed content (reliably)
+* to reference content (with fixed and reliable hyperlinks)
+
+## Why
+
+* to reveal "the truth"
+* to gain more eyeballs
+* to change people's minds
+
+
+# Government Employee
+
+The Government Employee (local/regional/national)
+
+## Wants
+
+* to obtain context (encompassing material)
+* to obtain meta-data (dates, locations, original creator/broadcaster/publisher, transcript)
+* to find related content
+
+## Why
+
+* to reveal "the truth"
+* to justify actions
+* to ensure "justice"
+* to gain power
+* to preserve power
+
+
+
