@@ -93,5 +93,15 @@ The Government Employee (local/regional/national)
 * to gain power
 * to preserve power
 
+# Single User Stories
 
+Here we delve into actual scenarios in more detail. (We may decide that this is more detail than is required).
+
+## As a Social Media User I want to ...
+
+* be able to quickly retrieve a link to the primary source material
+* specify a start and stop point
+* generate a link that points to the start and stop point
+* automatically displays the video in the timeline (preferably with captions for silent consumption)
+* saves my share
 
