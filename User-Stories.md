@@ -1,16 +1,18 @@
 User stories describe the type of user, what they want and why.
 
-# Social Media User (Hobbyist)
+# High Level
+
+## Social Media User (Hobbyist)
 
 The Social Media User is a user that encounters video clips on Social Media (Twitter, Facebook, Instagram, Medium etc).
 
-## Wants
+### Wants
 
 * to obtain context (encompassing material)
 * to obtain meta-data (dates, locations, original broadcaster/publisher, transcript)
 * to share extra information with others
 
-## Why
+### Why
 
 * to use in discussion
 * to use in creating new social media content
@@ -18,11 +20,11 @@ The Social Media User is a user that encounters video clips on Social Media (Twi
 * to boost own personal brand
 
 
-# Student (Media / Social)
+## Student (Media / Social)
 
 The Student is looking for a tool that will help them produce material as part of their studies. 
 
-## Wants 
+### Wants 
 
 * to obtain context (encompassing material)
 * to obtain meta-data (dates, locations, original creator/broadcaster/publisher, transcript)
@@ -30,17 +32,17 @@ The Student is looking for a tool that will help them produce material as part o
 * to embed content (reliably)
 * to reference content (with fixed and reliable hyperlinks)
 
-## Why
+### Why
 
 * to write critiques / essays
 * to obtain a qualification in relevant studies
 
 
-# Journalist 
+## Journalist 
 
 The Journalist writes articles in an attempt to promote a specific world-view for themselves or their organisation.
 
-## Wants
+### Wants
 
 * to obtain context (encompassing material)
 * to obtain meta-data (dates, locations, original creator/broadcaster/publisher, transcript)
@@ -48,17 +50,17 @@ The Journalist writes articles in an attempt to promote a specific world-view fo
 * to embed content (reliably)
 * to reference content (with fixed and reliable hyperlinks)
 
-## Why
+### Why
 
 * to reveal "the truth"
 * to gain more eyeballs
 * to keep their corporate sponsors happy (if they have them)
 
-# Activist
+## Activist
 
 The Activist has a political agenda they wish to promote.
 
-## Wants
+### Wants
 
 * to obtain context (encompassing material)
 * to obtain meta-data (dates, locations, original creator/broadcaster/publisher, transcript)
@@ -66,24 +68,24 @@ The Activist has a political agenda they wish to promote.
 * to embed content (reliably)
 * to reference content (with fixed and reliable hyperlinks)
 
-## Why
+### Why
 
 * to reveal "the truth"
 * to gain more eyeballs
 * to change people's minds
 
 
-# Government Employee
+## Government Employee
 
 The Government Employee (local/regional/national)
 
-## Wants
+### Wants
 
 * to obtain context (encompassing material)
 * to obtain meta-data (dates, locations, original creator/broadcaster/publisher, transcript)
 * to find related content
 
-## Why
+### Why
 
 * to reveal "the truth"
 * to justify actions
