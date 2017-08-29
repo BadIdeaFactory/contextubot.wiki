@@ -102,7 +102,7 @@ Here we delve into actual scenarios in more detail. (We may decide that this is 
 1. Be able to quickly retrieve a link to the primary source material while specifying a start and stop point
 and generate a link that points to the start and stop point.
 
-2. Have resulting links from my search that I place in my timeline display the video inline (preferably with captions for silent consumption).
+2. Have resulting links from my search display the video inline (preferably with captions for silent consumption) when I place it in my timeline.
 
 3. Easily retrieve my past generated primary source links.
 
