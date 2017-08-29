@@ -1,6 +1,6 @@
-User stories describe the type of user, what they want and why.
+# High Level View
 
-# High Level
+A high level summary of user types, what they want and why.
 
 ## Social Media User (Hobbyist)
 
