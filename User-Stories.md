@@ -93,15 +93,25 @@ The Government Employee (local/regional/national)
 * to gain power
 * to preserve power
 
-# Single User Stories
+# Detailed User Stories
 
 Here we delve into actual scenarios in more detail. (We may decide that this is more detail than is required).
 
 ## As a Social Media User I want to ...
 
-* be able to quickly retrieve a link to the primary source material
-* specify a start and stop point
-* generate a link that points to the start and stop point
-* automatically displays the video in the timeline (preferably with captions for silent consumption)
-* saves my share
+1. Be able to quickly retrieve a link to the primary source material while specifying a start and stop point
+and generate a link that points to the start and stop point.
 
+2. Have resulting links from my search that I place in my timeline display the video inline (preferably with captions for silent consumption).
+
+3. Easily retrieve my past generated primary source links.
+
+4. See where I have used my generated primary source links.
+
+5. Have some idea of engagement with my primary source links.
+
+## As a Journalist I want to ...
+
+1. Be reasonably sure that the link to primary source material won't break.
+
+2. Know who broadcasted the primary source material and when.
