@@ -144,5 +144,23 @@ and generate a link that points to the start and stop point.
 
 6. Be able to view similar material and/or material by the same broadcaster.
 
+7. Have some idea of engagement with my primary source links.
+
+8. Know what other primary source material users are linking to.
+
+
+## As an Activist I want to ...
+
+1. Be able to quickly find the primary source material for any given clip.
+
+2. Know who broadcasted the primary source material and when.
+
+3. Know who the people are in the material and to draw further data on them from 3rd party sites.
+
+4. Be able to view similar material.
+
+5. Track the number of people that have viewed the link that I generate.
+
+6. Know what other primary source material users are linking to.
 
 
