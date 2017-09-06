@@ -102,16 +102,47 @@ Here we delve into actual scenarios in more detail. (We may decide that this is 
 1. Be able to quickly retrieve a link to the primary source material while specifying a start and stop point
 and generate a link that points to the start and stop point.
 
-2. Have resulting links from my search display the video inline (preferably with captions for silent consumption) when I place it in my timeline.
+2. Too easily share on social media from both desktop and mobile platforms.
 
-3. Easily retrieve my past generated primary source links.
+3. Have resulting links from my search display the video inline (preferably with captions for silent consumption) when I place it in my timeline.
 
-4. See where I have used my generated primary source links.
+4. Easily retrieve my past generated primary source links.
 
-5. Have some idea of engagement with my primary source links.
+5. See where I have used my generated primary source links.
+
+6. Have some idea of engagement with my primary source links.
+
+
+## As a Student I want to ...
+
+1. Be able to find the primary source material for any given clip.
+
+2. Be reasonably sure that the primary source material is authentic.
+
+3. Know who broadcasted the primary source material and when.
+
+4. Know who the people are in the material and to draw further data on them from 3rd party sites.
+
+5. Be reasonably sure that the associated meta-data is correct.
+
+6. Be able to view similar material and/or material by the same broadcaster.
+
+7. Be able to establish historic context.
+
 
 ## As a Journalist I want to ...
 
 1. Be reasonably sure that the link to primary source material won't break.
 
-2. Know who broadcasted the primary source material and when.
+2. Be reasonably sure that the primary source material is authentic.
+
+3. Know who broadcasted the primary source material and when.
+
+4. Know who the people are in the material and to draw further data on them from 3rd party sites.
+
+5. Be reasonably sure that the associated meta-data is correct.
+
+6. Be able to view similar material and/or material by the same broadcaster.
+
+
+
