@@ -1,4 +1,30 @@
-```json
+## Context sources
+- TV Archive (did any portion of a clip appear in archived broadcast TV) ([example](https://archive.org/metadata/FOXNEWS_20100731_020000_Greta_Van_Susteren))
+   - Network / Station
+   - Air time
+   - Key words from the program
+   - Facial recognition data (available for cable news, some faces)
+   - Start time / stop time
+   - Transcript (SRT)
+   - Program topics
+   - Up to 3 minutes of video around the moment (Could be used to extract more information)
+- Derivable information
+   - NLP on transcript (topic / claim detection)
+   - Face detection (not recognition per se) from the videos
+   - Moments of intensity / high vocal pitch from the audio
+- Fact Check API
+   - Related fact checks to transcript?
+
+## Initial Schema
+
+Should we use the MediaObject and Clips schema.org thing?  Or should we
+just come up with our own...
+
+
+## "Aspirational" Schema
+This has more data than we care about or need.
+
+```
     {
         mediaObject: ((http://schema.org/MediaObject)),
         transcript: ""
