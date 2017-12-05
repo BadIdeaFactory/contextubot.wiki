@@ -127,3 +127,38 @@ This has more data than we care about or need.
         ]
     }
 ```
+
+
+Here is an example "dummy data" for our initial version:
+
+```
+    {
+        mediaObject: ((http://schema.org/MediaObject)),
+        transcript: ""
+        transcludes: [
+            {
+                clip_start: 0,
+                transclude_start: 0,
+                duration: 0,
+                mediaObject: ((http://schema.org/MediaObject)),
+                broadcast: {
+                    airtime: 0,
+                    network: ((http://schema.org/Organization)),
+                    station: ((http://schema.org/Organization)),
+                    programName: '',
+                    description: '',
+                },
+                before: {
+                    duration: 0,
+                    mediaObject: ((http://schema.org/MediaObject)),
+                    transcript: '',
+                }
+                after: {
+                    duration: 0,
+                    mediaObject: ((http://schema.org/MediaObject)),
+                    transcript: '',
+                }
+            },
+        ],
+    }
+```
