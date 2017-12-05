@@ -132,33 +132,77 @@ This has more data than we care about or need.
 Here is an example "dummy data" for our initial version:
 
 ```
+```
     {
-        mediaObject: ((http://schema.org/MediaObject)),
-        transcript: ""
-        transcludes: [
+        "mediaObject": {
+            "@context": "http://schema.org",
+            "@type": "VideoObject",
+            "contentUrl": "https://archive.org/details/TrumpTape",
+            "description": "Donald Trump talking to Billy Bush about how he sexually harasses women.",
+            "duration": 140,
+            "encodingFormat": "mp4",
+            "name": "trumptape.mp4"
+        },
+        "transcript": "INSERT TRANSCRIPT HERE.""
+        "transcludes": [
             {
-                clip_start: 0,
-                transclude_start: 0,
-                duration: 0,
-                mediaObject: ((http://schema.org/MediaObject)),
-                broadcast: {
-                    airtime: 0,
-                    network: ((http://schema.org/Organization)),
-                    station: ((http://schema.org/Organization)),
-                    programName: '',
-                    description: '',
+                "clipStart": 0,
+                "transcludeStart": 0,
+                "duration": 0,
+                "mediaObject": {
+                    "@context": "http://schema.org",
+                    "@type": "VideoObject",
+                    "contentUrl": "https://archive.org/details/TrumpTape",
+                    "description": "Donald Trump talking to Billy Bush about how he sexually harasses women.",
+                    "duration": 140,
+                    "encodingFormat": "mp4",
+                    "name": "trumptape.mp4"
+                },
+                "broadcast": {
+                    "airtime": 0,
+                    },
+                    "station": {
+                        "@context":"http://schema.org",
+                        "@type":"BroadcastService",
+                        "name":"WAAY-TV",
+                        "broadcastDisplayName":"ABC",
+                        "broadcastTimezone": "-8:00",
+                        "broadcastAffiliateOf":{
+                            "@type":"Organization",
+                            "name":"ABC"
+                        }
+                    },
+                    "programName": ",
+                    "description": ",
                 },
                 before: {
-                    duration: 0,
-                    mediaObject: ((http://schema.org/MediaObject)),
-                    transcript: '',
+                    "duration": 0,
+                    "mediaObject": {
+                        "@context": "http://schema.org",
+                        "@type": "VideoObject",
+                        "contentUrl": "https://archive.org/details/TrumpTape",
+                        "description": "Donald Trump talking to Billy Bush about how he sexually harasses women.",
+                        "duration": 140,
+                        "encodingFormat": "mp4",
+                        "name": "trumptape.mp4"
+                    },
+                    "transcript": "",
                 }
                 after: {
                     duration: 0,
-                    mediaObject: ((http://schema.org/MediaObject)),
+                    mediaObject: {
+                        "@context": "http://schema.org",
+                        "@type": "VideoObject",
+                        "contentUrl": "https://archive.org/details/TrumpTape",
+                        "description": "Donald Trump talking to Billy Bush about how he sexually harasses women.",
+                        "duration": 140,
+                        "encodingFormat": "mp4",
+                        "name": "trumptape.mp4"
+                    },
                     transcript: '',
                 }
             },
         ],
     }
+```
 ```
